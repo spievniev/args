@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.0](https://github.com/spievniev/args/releases/tag/v2.1.0)
+
+### Fixed
+
+- Options used to match by prefix instead of full text
+
 ## [2.0.0](https://github.com/spievniev/args/releases/tag/v2.0.0)
 
 ### **BREAKING** Changed

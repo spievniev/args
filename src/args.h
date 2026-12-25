@@ -28,7 +28,7 @@ SOFTWARE.
                                                     DOCUMENTATION
 =======================================================================================================================
 
-args v2.0.1 - Command-line argument parser for C/C++
+args v2.1.0 - Command-line argument parser for C/C++
 Github: https://github.com/spievniev/args
 
 1. Introduction
@@ -731,7 +731,10 @@ static Args__Option *args__find_option(Args *a, Args__ParsedOption option) {
         if (option.is_short) {
             if (i->short_name == option.as.short_name) return i;
         } else {
-            if (strncmp(i->long_name, option.as.long_.start, option.as.long_.length) == 0) return i;
+            if (strlen(i->long_name) == option.as.long_.length
+                && strncmp(i->long_name, option.as.long_.start, option.as.long_.length) == 0) {
+                return i;
+            }
         }
     }
     return NULL;
